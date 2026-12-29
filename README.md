@@ -2,7 +2,7 @@
 
 Explore the [Power BI report](supermarket-sales-dashboard.pbix) and [source workbook](Sales-Dashboard-file.xlsx).
 
-![Supermarket sales dashboard dashboard](sales-dashboard.png)
+![Supermarket sales dashboard in Power BI](sales-dashboard.png)
 
 [Read the case study on Medium](https://medium.com/@neilangelomartinez/supermarket-sales-dashboard-6a24fc6222cb)
 
